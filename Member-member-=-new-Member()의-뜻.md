@@ -2,14 +2,14 @@
 
 **Member member = new Member();** -> 인스턴스 = new 생성자
 
-	•	new Member(): Member 클래스의 생성자를 호출하여 새로운 Member 객체(인스턴스)를 생성하고 초기화합니다. 생성자는 Member 클래스에서 정의된 대로 객체의 초기 상태를 설정하는 역할을 합니다.
-	•	Member member: member라는 이름의 변수를 선언하고, 이 변수는 Member 클래스 타입의 객체를 참조할 수 있습니다.
-	•	바인딩: new Member()를 통해 생성된 Member 객체는 member라는 참조 변수에 바인딩됩니다. 즉, member 변수는 이제 새로 생성된 Member 객체를 가리키게 됩니다.
+- new Member(): Member 클래스의 생성자를 호출하여 새로운 Member 객체(인스턴스)를 생성하고 초기화합니다. 생성자는 Member 클래스에서 정의된 대로 객체의 초기 상태를 설정하는 역할을 합니다.
+- Member member: member라는 이름의 변수를 선언하고, 이 변수는 Member 클래스 타입의 객체를 참조할 수 있습니다.
+- 바인딩: new Member()를 통해 생성된 Member 객체는 member라는 참조 변수에 바인딩됩니다. 즉, member 변수는 이제 새로 생성된 Member 객체를 가리키게 됩니다.
 
 요약:
 
-	•	new Member(): 생성자를 호출하여 Member 클래스의 새 인스턴스를 생성하고 초기화합니다.
-	•	member: 새로 생성된 인스턴스를 참조하는 변수입니다.
+- new Member(): 생성자를 호출하여 Member 클래스의 새 인스턴스를 생성하고 초기화합니다.
+- member: 새로 생성된 인스턴스를 참조하는 변수입니다.
 
 결과적으로, 이 코드는 member 변수에 새로 생성된 Member 객체를 바인딩(참조)하여 이후에 이 객체를 사용할 수 있게 합니다.
 
